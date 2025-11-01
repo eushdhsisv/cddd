@@ -1,0 +1,485 @@
+/*
+Author: Anton Daniels | Comerica Bank
+Version: 1.0
+*/
+
+
+
+@font-face{
+font-family:"Trade Gothic W01 Light";
+src:url("../fonts/trade-gothic/675355/1d699af3-0e50-4c4b-a343-42d071e85714.eot?#iefix");
+src:url("../fonts/trade-gothic/675355/1d699af3-0e50-4c4b-a343-42d071e85714.eot?#iefix") format("eot"),url("../fonts/trade-gothic/675355/537b145a-6a7d-4787-81d9-7228d3a42458.woff") format("woff"),url("../fonts/trade-gothic/675355/8e50278c-45cd-4808-b774-24767d958f17.ttf") format("truetype"),url("../fonts/trade-gothic/675355/d918b947-5fcb-42e2-8286-a98a801876de.svg#d918b947-5fcb-42e2-8286-a98a801876de") format("svg");
+}
+@font-face{
+font-family:"Trade Gothic W01 Roman";
+src:url("../fonts/trade-gothic/675364/413d9688-00d4-47c4-bb55-656a0cd396e9.eot?#iefix");
+src:url("../fonts/trade-gothic/675364/413d9688-00d4-47c4-bb55-656a0cd396e9.eot?#iefix") format("eot"),url("../fonts/trade-gothic/675364/c4aef0d4-bfcf-4790-acf5-909881f411e8.woff") format("woff"),url("../fonts/trade-gothic/675364/e741f29c-bc18-4343-bff3-db2465a0be3e.ttf") format("truetype"),url("../fonts/trade-gothic/675364/853e2a9b-4057-42a5-ad7e-0762cda0b13c.svg#853e2a9b-4057-42a5-ad7e-0762cda0b13c") format("svg");
+}
+@font-face{
+font-family:"Trade Gothic W01 Obl";
+src:url("../fonts/trade-gothic/675361/59fa12c0-25c9-4c0c-bd1e-32204311d86d.eot?#iefix");
+src:url("../fonts/trade-gothic/675361/59fa12c0-25c9-4c0c-bd1e-32204311d86d.eot?#iefix") format("eot"),url("../fonts/trade-gothic/675361/1c164451-034c-41f5-9542-390709016510.woff") format("woff"),url("../fonts/trade-gothic/675361/7062b4ff-265a-4366-b34f-443ec5cc2dad.ttf") format("truetype"),url("../fonts/trade-gothic/675361/09f52831-e1cf-48be-9c1e-2d1577e420b7.svg#09f52831-e1cf-48be-9c1e-2d1577e420b7") format("svg");
+}
+@font-face{
+font-family:"Trade Gothic W01 Bold";
+src:url("../fonts/trade-gothic/675331/2e9af08f-0faf-45e3-9767-78a700434af3.eot?#iefix");
+src:url("../fonts/trade-gothic/675331/2e9af08f-0faf-45e3-9767-78a700434af3.eot?#iefix") format("eot"),url("../fonts/trade-gothic/675331/f51d24dd-8256-43c6-ba1a-6aeae9d3f262.woff") format("woff"),url("../fonts/trade-gothic/675331/955ee494-66b2-4eb2-8f19-bc3a088df16d.ttf") format("truetype"),url("../fonts/trade-gothic/675331/d5153ad4-7c93-4757-9147-640e69ec4801.svg#d5153ad4-7c93-4757-9147-640e69ec4801") format("svg");
+}
+@font-face{
+font-family:"Trade Gothic W01 Cn 18";
+src:url("../fonts/trade-gothic/675349/087e5c21-3358-4cf3-9d2c-289a03a48292.eot?#iefix");
+src:url("../fonts/trade-gothic/675349/087e5c21-3358-4cf3-9d2c-289a03a48292.eot?#iefix") format("eot"),url("../fonts/trade-gothic/675349/fb754dec-aa8f-444c-be48-868464c47ab0.woff") format("woff"),url("../fonts/trade-gothic/675349/295ff20c-2b48-4fa6-be92-a53bbf9bbbb4.ttf") format("truetype"),url("../fonts/trade-gothic/675349/c573d9d0-0726-4b95-aeee-fb621a299563.svg#c573d9d0-0726-4b95-aeee-fb621a299563") format("svg");
+}
+@font-face{
+font-family:"TradeGothicW01-BoldCn20 675334";
+src:url("../fonts/trade-gothic/675334/257c802f-349c-4b4d-aefa-546d5de15ec6.eot?#iefix");
+src:url("../fonts/trade-gothic/675334/257c802f-349c-4b4d-aefa-546d5de15ec6.eot?#iefix") format("eot"),url("../fonts/trade-gothic/675334/5fdc935e-9e30-442a-bbe9-8d887b858471.woff") format("woff"),url("../fonts/trade-gothic/675334/616c4c87-a077-43f4-a9f4-f01267c13818.ttf") format("truetype"),url("../fonts/trade-gothic/675334/c901ad5f-a842-4549-a1f4-583a97f7e169.svg#c901ad5f-a842-4549-a1f4-583a97f7e169") format("svg");
+}
+
+h1 {
+    font-family: 'Trade Gothic W01 Light', arial, sans-serif; font-size: 36px;
+    color: #333333; font-weight: 100;
+    font-weight: normal;
+}
+h2 {
+    font-family: 'Trade Gothic W01 Light', arial, sans-serif; font-size: 30px;
+    color: #333333;
+}
+h3 {
+    font-family: 'Trade Gothic W01 Cn 18', arial, sans-serif; font-size: 24px;
+    color: #002F6C;
+}
+h4 {
+    font-family: 'Trade Gothic W01 Bold', arial, sans-serif; font-size: 18px;
+    color: #333;
+}
+h5 {
+    font-family: 'Trade Gothic W01 Bold', arial, sans-serif; font-size: 16px;
+    color: #333333;
+}
+h6 {
+    font-family: 'Trade Gothic W01 Cn 18', arial, sans-serif; font-size: 12px;
+    color: #333333; text-transform: uppercase;
+}
+
+.vert-middle {
+    vertical-align: middle;
+}
+
+
+.wrapper {
+    margin: 25px auto; position: relative;
+}
+
+.container {
+    width: 100%; position: relative;
+    min-width: 1120px; max-width: 1120px;
+}
+
+
+ul#top-user-information {
+  margin-right: -30px;
+    list-style: none; color: #FFFFFF;
+    text-align: right; font-size: 12px;
+}
+ul#top-user-information a:hover {
+    color: #FFFFFF; text-decoration: underline;
+}
+    ul#top-user-information li {
+        display: inline-block; padding: 0 8px;
+        border-right: 1px #FFFFFF solid;
+    }
+    ul#top-user-information li.last {
+        display: inline-block; padding: 0 8px;
+        border-right: 0;
+    }
+
+.icon_fa{
+      font-size: 16px;
+      padding-left: 3px;
+    }
+
+.main-logo {
+    position: absolute;
+    z-index: 100;
+    overflow: hidden;
+    width: 270px;
+    height: 63px;
+    border-bottom: 1px solid rgb(154,151,151);
+    background-color: #f0f0f0;
+}
+.comerica-logo-top {
+    padding-left : 25px;
+    padding-right: 25px;
+    padding-top: 4px;
+    padding-bottom : 4px;
+    width: 270px;
+    height: 63px;
+    border: 0;
+}
+
+ul.login-information {
+    list-style: none; float: right;
+    margin: 0; padding: 0;
+    font-size: 11px; color: #999999;
+}
+    ul.login-information li {
+        display: inline-block; padding: 0;
+    }
+
+.header-top-alerts {
+    vertical-align: middle;
+}
+
+.icon_fa{
+  font-size: 16px;
+  padding-left: 3px;
+}
+.page-container {
+    background: #FFFFFF; margin: 0 auto;
+    border: 1px #000000 solid;
+    overflow: hidden;
+}
+
+.main-container{
+  padding-top: 10px;
+}
+
+.navwrap {
+  background-color: #000000;
+  background-image: -webkit-linear-gradient(top, #63666A 0%, #000 100%);
+  background-image: -o-linear-gradient(top, #63666A 0%, #000 100%);
+  background-image: linear-gradient(to bottom, #63666A 0%, #000 100%);
+  background-repeat: repeat-x;
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF63666A', endColorstr='#FF000000', GradientType=0);
+  border-bottom: 1px solid rgb(154,151,151);
+  position: relative;
+  height: 63px;
+}
+
+.navwrap .col-xs-12 {
+    position: inherit;
+    padding-left: 25%; }
+
+.navbar {
+  background: #f0f0f0;
+  border-radius: 0px;
+  margin-bottom: 0px;
+  position: inherit; }
+
+.navbar-nav {
+  min-width: auto;
+  width: 100%; }
+
+.navbar-nav .dropdown-toggle, .navbar-nav .dropdown-toggle:hover, .navbar-nav .dropdown-toggle:focus, .navbar-nav .dropdown-toggle:active, .navbar-nav .open > a, .navbar-nav .open > a:hover, .navbar-nav .open > a:focus {
+    border-right: solid 1px #a8aeaf;
+    font-family: 'TradeGothicBoldCon', arial, sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    letter-spacing: 0.143em;
+    text-transform: uppercase;
+    text-decoration: none; }
+
+.navbar-nav .dropdown-toggle span, .navbar-nav .dropdown-toggle:hover span, .navbar-nav .dropdown-toggle:focus span, .navbar-nav .dropdown-toggle:active span, .navbar-nav .open > a span, .navbar-nav .open > a:hover span, .navbar-nav .open > a:focus span {
+      display: inline-block;
+      line-height: 13px !important;
+      vertical-align: middle; }
+
+.navbar-nav .dropdown-toggle a, .navbar-nav .dropdown-toggle:hover a, .navbar-nav .dropdown-toggle:focus a, .navbar-nav .dropdown-toggle:active a, .navbar-nav .open > a a, .navbar-nav .open > a:hover a, .navbar-nav .open > a:focus a {
+      color: #222222; }
+
+.navbar-nav .dropdown-toggle:hover, .navbar-nav .open > a:hover, .navbar-nav .dropdown-toggle:focus, .navbar-nav .open > a:focus, .navbar-nav .dropdown-toggle:active, .navbar-nav .open > a:active {
+      background: #397192;
+      background-image: -webkit-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+      background-image: -o-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+      background-image: linear-gradient(to bottom, #8dc8e8 0%, #397192 100%);
+      background-repeat: repeat-x;
+      filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF8DC8E8', endColorstr='#FF397192', GradientType=0);
+      -webkit-transition: all 1.7s ease-in-out !important;
+      -moz-transition: all 1.7s ease-in-out !important;
+      -o-transition: all 1.7s ease-in-out !important;
+      transition: all 1.7s ease-in-out !important; }
+
+.navbar-nav .dropdown-toggle:hover:hover, .navbar-nav .open > a:hover:hover, .navbar-nav .dropdown-toggle:focus:hover, .navbar-nav .open > a:focus:hover, .navbar-nav .dropdown-toggle:active:hover, .navbar-nav .open > a:active:hover {
+        text-decoration: none;
+        background-image: -webkit-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+        background-image: -o-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+        background-image: linear-gradient(to bottom, #8dc8e8 0%, #397192 100%);
+        background-repeat: repeat-x;
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF8DC8E'8, endColorstr='#FF397192', GradientType=0);
+        -webkit-transition: all 1.7s ease-in-out !important;
+        -moz-transition: all 1.7s ease-in-out !important;
+        -o-transition: all 1.7s ease-in-out !important;
+        transition: all 1.7s ease-in-out !important; }
+
+.navbar-nav li.subCategorySelected a.dropdown-toggle span, .navbar-nav li.open a.dropdown-toggle span, .navbar-nav li a:hover span,  .navbar-nav li a:focus span{
+    color: #ffffff; }
+
+.navbar-nav .open > a, .navbar-nav .open > a:hover, .navbar-nav .open > a:focus {
+    background: #397192;
+    background-image: -webkit-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+    background-image: -o-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+    background-image: linear-gradient(to bottom, #8dc8e8 0%, #397192 100%);
+    background-repeat: repeat-x;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF8DC8E8', endColorstr='#FF397192', GradientType=0);
+    -webkit-transition: all 1.7s ease-in-out !important;
+    -moz-transition: all 1.7s ease-in-out !important;
+    -o-transition: all 1.7s ease-in-out !important;
+    transition: all 1.7s ease-in-out !important; }
+
+    .navbar-nav .open > a:hover, .navbar-nav .open > a:hover:hover, .navbar-nav .open > a:focus:hover {
+      text-decoration: none;
+      background-image: -webkit-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+      background-image: -o-linear-gradient(top, #8dc8e8 0%, #397192 100%);
+      background-image: linear-gradient(to bottom, #8dc8e8 0%, #397192 100%);
+      background-repeat: repeat-x;
+      filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF8DC8E8', endColorstr='#FF397192', GradientType=0);
+      -webkit-transition: all 1.7s ease-in-out !important;
+      -moz-transition: all 1.7s ease-in-out !important;
+      -o-transition: all 1.7s ease-in-out !important;
+      transition: all 1.7s ease-in-out !important; }
+
+  .navbar-nav li {
+    position: inherit; }
+
+    .navbar-nav li a {
+      color: #333333; }
+
+    .navbar-nav li .dropdown-menu {
+      margin-top: -19px;
+      border-top: solid 1px #a8aeaf;
+      border-bottom: solid 1px #222222; }
+
+  .navbar-nav .dropdown-menu {
+    width: 100.2%;
+    border: none;
+    padding: 0; }
+
+    .navbar-nav .dropdown-menu .col-xs-3 {
+      min-height: 250px;
+      border-right: solid 1px #a8aeaf;
+      padding-top: 0.3em;
+      padding-bottom: 1em; }
+
+      .navbar-nav .dropdown-menu .col-xs-3.last {
+        border-right-color: #d0d3d4;
+        border-right-width: 0px;
+        border-right-style: none;
+        border-right: none; }
+
+    .navbar-nav .dropdown-menu .cma-btn {
+      position: absolute;
+      bottom: 0.5em; }
+
+    .navbar-nav .dropdown-menu .glyphicon-play {
+      top: -1px;
+      font-size: 8px;
+      color: #397192;
+      padding-right: 2px; }
+
+    .navbar-nav .dropdown-menu h4 {
+      font-family: 'TradeGothicLight', arial, sans-serif;
+      font-weight: 100;
+      font-style: normal;
+      color: #397192;
+      border-bottom: solid 2px #002f6c;
+      padding: 0 0 .2em; }
+
+    .navbar-nav .dropdown-menu ul {
+      margin: 0 0 1em; }
+
+    .navbar-nav .dropdown-menu li {
+      padding: 0.2em 0;
+      border-bottom: solid 1px #a8aeaf; }
+
+      .navbar-nav .dropdown-menu li a {
+        font-size: 12px; }
+
+      .navbar-nav .dropdown-menu li:last-of-type {
+        border-bottom: none; }
+
+
+.navbar {
+  display: block !important;
+  height: auto !important;
+  padding-bottom: 0;
+  min-height: 0px;
+  overflow: visible !important;
+}
+
+.navbar-nav {
+  float: left;
+margin: -1px;  }
+
+.navbar-nav > li {
+  float: left; }
+
+  .navbar-nav > li > a {
+    padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.segment-title {
+  position: absolute;
+  /*background-image: -webkit-linear-gradient(top, #63666A 0%, #000 100%);
+  background-image: -o-linear-gradient(top, #63666A 0%, #000 100%);
+  background-image: linear-gradient(to bottom, #63666A 0%, #000 100%);
+  background-repeat: repeat-x;*/
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#FF63666A', endColorstr='#FF000000', GradientType=0);
+  max-height: 60px; }
+
+  .segment-title h5 {
+    font-family: 'Trade Gothic W01 Cn 18', arial, sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    letter-spacing: 0.143em;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #ffffff;
+    width: 100%;
+    text-align: center;
+    margin-top: 2.2em;
+    margin-bottom: 0; }
+
+
+
+
+/* menu on hover - with animation */
+.dropdown.drop-collapsed .dropdown-menu {
+  height: 0 !important;
+  z-index: -1; }
+
+.dropdown .dropdown-menu {
+  overflow: hidden;
+  -webkit-transition: height 0.65s ease;
+  transition: height 0.65s ease; }
+
+.navbar-nav > li > .dropdown-menu {
+  display: block;
+  visibility: hidden;
+  opacity: 0; }
+
+.navbar-nav > li.open .dropdown-menu {
+  visibility: visible;
+  opacity: 1; }
+
+.navbar-inner {
+  filter: none; }
+
+.breadcrumb, .user-status {
+  margin-bottom: 0;
+  font-size: 10px;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+
+.breadcrumb{
+  padding: 2px 8px;
+    list-style: none;
+    background-color: #d0d3d4;
+    border-radius: 0;
+}
+.breadcrumb a{
+  color: #333;
+
+}
+.breadcrumb a:hover{
+
+  text-decoration: underline;
+}
+
+.breadcrumb > .active{
+color:  #446e97;
+font-weight: bold;
+}
+
+.breadcrumb > li + li:before {
+    content: "| ";
+    padding: 0 5px;
+    color: #333333;
+    font-size: 0.9em;
+  }
+
+#pre-login .navbar{
+    height:37px !important;
+  }
+
+#pre-login .nav_bkdg_prelogin{
+    height:63px;
+  }
+
+#pre-login ol.breadcrumb{
+  background-color : #f0f0f0;
+  height : 26px;
+  border-bottom: 1px solid rgb(154,151,151);
+}
+
+     #footer {
+       background: #333333;
+       color: #FFFFFF; font-size: 10px;
+        margin: 0 auto;
+        line-height: 1.25em;
+        width: 100%; max-width: 1020px;
+        padding-bottom: 10px;
+        font-size: 10px;
+        letter-spacing: 0.143em;
+
+    }
+
+    #footer h6{
+      font-family: 'Trade Gothic W01 Cn 18';
+      font-weight: normal;
+      font-style: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.143em;
+      font-size: 12px;
+      color:#FFF;
+    }
+         #footer ul {
+           padding-left: 0;
+    -webkit-padding-start: 0;
+    list-style: none;
+           font-family: 'Helvetica neue'
+            list-style: none;
+            display: inline-block;
+            margin: 10px 20px 0 0; padding: 0;
+            vertical-align: top;
+        }
+             #footer ul li {
+                margin-bottom: 5px;
+            }
+                 #footer ul li a {
+                    color: inherit;
+                    text-transform: uppercase;
+
+                }
+                 #footer ul li a:hover {
+                    color: inherit;
+                    text-decoration: underline;
+                }
+
+.raise-tagline {
+        background-image: url("/images/raise-tagline-sample-trans.png");
+        text-align: right;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        height: 86px;
+        max-width: 530px;
+      }
+
+
+
+@media all and (min-width: 1px) and (max-width: 1200px) {
+
+    .container {
+        width: 100%; position: relative;
+        min-width: 992px; max-width: 992px;
+    }
+
+        footer #container {
+            margin: 0 auto;
+            width: 100%; max-width: 900px;
+        }
+
+}
